@@ -33,7 +33,7 @@ export default function People() {
 				youtubeChannelUrl='https://www.youtube.com/@BoxyPlayz0'
 				latestEpisodeTitle=' Rusticraft Events 2 '
 				trivia={['Web Designer']}
-				latestSeason={1.5}
+				latestSeason={2}
 			/>
 			<Human
 				head={Meerpup}
@@ -43,12 +43,12 @@ export default function People() {
 				latestEpisode='https://www.youtube.com/watch?v=In3n9gUExZg'
 				latestEpisodeTitle='RustiCraft Season 1.5, Episode 2 – Spawn Build!'
 				youtubeChannelUrl='https://www.youtube.com/@meerpup1'
-				latestSeason={1.5}
+				latestSeason={2}
 			/>
 			<Human
 				head={Splitzy}
 				name='Splitzy'
-				firstSeason={1.5}
+				firstSeason={2}
 				latestEpisode='https://www.youtube.com/watch?v=JNTArHhOr4g'
 				latestEpisodeTitle='JUst another Laggy day on the RustiCraft SMP :D'
 				youtubeChannelUrl='https://www.youtube.com/@splitzydfg'
@@ -61,15 +61,14 @@ export default function People() {
 				latestEpisode='https://www.youtube.com/watch?v=oBpv8v3smKY'
 				youtubeChannelUrl='https://www.youtube.com/@Blizzard_Animate'
 				latestEpisodeTitle='Live🔴 Rusticraft SMP End Fight. Come Chill'
-				latestSeason={1.5}
+				latestSeason={2}
 			/>
 			<Human
 				head={NoCakez}
 				name='NoCakez'
 				firstSeason={1}
 				youtubeChannelUrl='https://www.youtube.com/@TheAlienYouTuber'
-				latestSeason={1.5}
-				left
+				latestSeason={2}
 			/>
 			<Human
 				head={Flame}
@@ -78,7 +77,7 @@ export default function People() {
 				youtubeChannelUrl='https://www.youtube.com/@FlameRV2008'
 				latestEpisode='https://www.youtube.com/watch?v=xyONh2jlbgs'
 				latestEpisodeTitle='Home Sweet Home | RustiCraft Ep 1| Minecraft'
-				latestSeason={1.5}
+				latestSeason={2}
 			/>
 			<Human
 				head={Random}
@@ -87,7 +86,7 @@ export default function People() {
 				youtubeChannelUrl='https://www.youtube.com/@a-random-show'
 				latestEpisode='https://www.youtube.com/watch?v=-kqwIt-UbTA'
 				latestEpisodeTitle='When you play Minecraft whit that friend'
-				latestSeason={1.5}
+				latestSeason={2}
 			/>
 			<Human
 				head={Radison}
@@ -95,6 +94,7 @@ export default function People() {
 				firstSeason={1}
 				youtubeChannelUrl='https://www.youtube.com/@radistongamer'
 				latestSeason={1.5}
+				left
 			/>
 			<Human
 				head={Proper}
@@ -102,6 +102,7 @@ export default function People() {
 				firstSeason={1}
 				youtubeChannelUrl='https://www.youtube.com/@Proper_Gamer13'
 				latestSeason={1.5}
+				left
 			/>
 			<Human
 				head={DuckManHead}
@@ -110,21 +111,22 @@ export default function People() {
 				youtubeChannelUrl='https://www.youtube.com/@the_duckman1'
 				latestEpisode='https://www.youtube.com/watch?v=EfplqjWUPwo'
 				latestEpisodeTitle='END FIGHT - TRAILER (Rusticraft season 1.5)'
-				latestSeason={1.5}
+				latestSeason={2}
 			/>
 			<Human
 				head={DrCheff}
 				name='DrCheff'
 				firstSeason={1}
 				youtubeChannelUrl='https://www.youtube.com/@DrCheff'
-				latestSeason={1.5}
+				latestSeason={2}
+				left
 			/>
 			<Human
 				head={Rain}
 				name='RainNova'
 				firstSeason={1}
 				youtubeChannelUrl='https://www.youtube.com/@rainnova-z5i'
-				latestSeason={1.5}
+				latestSeason={2}
 			/>
 			<Human
 				head={BlackJotunn}

@@ -41,8 +41,25 @@
 						{
 							"episodeNumber": 4,
 							"url": "https://youtu.be/Acj1OIP6-Rc?si=a2G14sX8pOA8nbZN",
-							"name": "Big Changes!",
+							"name": "I'VE BEEN PRANKED!",
 							"id": "Acj1OIP6-Rc"
+						}
+					]
+				},
+				{
+					"seasonNumber": 2,
+					"episodes": [
+						{
+							"episodeNumber": 1,
+							"id": "aQC8yYDEM3c",
+							"name": "Starting my New Base!",
+							"url": "https://youtu.be/aQC8yYDEM3c?si=kWdSjkewC6lsFKly"
+						},
+						{
+							"episodeNumber": 2,
+							"id": "MuB6zpZOBfY",
+							"name": "Starter Base Progress!",
+							"url": "https://youtu.be/MuB6zpZOBfY?si=pHNwHkzqqjxs1i9q"
 						}
 					]
 				}
@@ -99,6 +116,17 @@
 							"id": "y40h55FUvOA"
 						}
 					]
+				},
+				{
+					"seasonNumber": 2,
+					"episodes": [
+						{
+							"episodeNumber": 1,
+							"name": "Battle at the End of the Game",
+							"id": "TO_bfQSBJrs",
+							"url": "https://youtu.be/TO_bfQSBJrs?si=DPDq3JDjkPU11lCT"
+						}
+					]
 				}
 			]
 		},
@@ -115,6 +143,34 @@
 							"name": "Rusticraft SMP vs Blizzard",
 							"url": "https://youtu.be/V4hGqzmbNJQ?si=vzAQUlXeZakonbdL",
 							"id": "V4hGqzmbNJQ"
+						}
+					]
+				},
+				{
+					"seasonNumber": 1.5,
+					"episodes": [
+						{
+							"episodeNumber": 1,
+							"name": "Turning Minecraft's Worst Spawn Into Minecraft's Greatest Spawn",
+							"id": "nPatxY1puHQ",
+							"url": "https://youtu.be/nPatxY1puHQ?si=s70BpgD7CLA9Q5v6"
+						},
+						{
+							"episodeNumber": 2,
+							"name": "Using Exploits to Win Minecraft's Purge",
+							"id": "8W6FissPmcU",
+							"url": "https://youtu.be/8W6FissPmcU?si=lJ9lkCdr2HlHEUtM"
+						}
+					]
+				},
+				{
+					"seasonNumber": 2,
+					"episodes": [
+						{
+							"episodeNumber": 1,
+							"id": "WquhH79kScE",
+							"name": "Dominating the End Fight on the Rusticraft SMP",
+							"url": "https://youtu.be/WquhH79kScE?si=xDWLtF0CiAlaK0gF"
 						}
 					]
 				}
