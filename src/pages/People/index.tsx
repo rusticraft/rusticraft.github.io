@@ -142,13 +142,14 @@ export default function People() {
 				name='Mask'
 				firstSeason={1.5}
 				youtubeChannelUrl='https://www.youtube.com/@Maskedmcyt'
-				latestSeason={1.5}
+				left
 			/>
 			<Human
 				head={Frankie}
 				name='Se7zz'
 				firstSeason={1.5}
 				youtubeChannelUrl='https://www.youtube.com/@Se7zz'
+				left
 			/>
 		</div>
 	);
