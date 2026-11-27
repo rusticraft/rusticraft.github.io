@@ -26,7 +26,7 @@ export default function Header() {
 					target='_self'>
 					{getTranslation('People', lang)}
 				</Link>
-				<Link
+				{/* <Link
 					href='/season1'
 					class={url == '/season1' && 'active'}
 					target='_self'>
@@ -37,7 +37,7 @@ export default function Header() {
 					class={url == '/season1.5' && 'active'}
 					target='_self'>
 					{getTranslation('Season', lang)} 1.5
-				</Link>
+				</Link> */}
 				<Link href='https://www.youtube.com/watch?v=8lXrZ2UJ4RU'>
 					{getTranslation('JoinServer', lang)}
 				</Link>
